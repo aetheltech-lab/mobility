@@ -212,17 +212,17 @@ function App() {
               <div className="bg-amber-500/10 border border-amber-500/30 rounded-2xl p-8 text-center shadow-[0_0_30px_rgba(245,158,11,0.1)]">
                 <Clock className="text-amber-400 mx-auto mb-4 animate-bounce" size={48} />
                 <h3 className="text-xl font-black text-amber-400 uppercase tracking-widest mb-2">Awaiting Payment</h3>
-                <p className="text-zinc-400 text-sm mb-6">Please transfer <strong className="text-white text-lg">€{assetData.pendingRevenue}</strong> via Revolut to complete your rental.</p>
+                <p className="text-zinc-400 text-sm mb-6">Your total is <strong className="text-white text-lg">€{assetData.pendingRevenue}</strong>. Click below to pay securely via Apple Pay, Google Pay, or Card.</p>
                 
-                {/* ⚡ DIRECT REVOLUT LINK & CANCEL BUTTON */}
+                {/* ⚡ STRIPE DIRECT UPLINK & CANCEL BUTTON */}
                 <div className="flex flex-col gap-3">
                     <a 
-                        href="https://revolut.me/aetheltech" 
+                        href="https://buy.stripe.com/test_8wMaFp70q77f2zK8ww" 
                         target="_blank" 
                         rel="noopener noreferrer"
-                        className="inline-flex justify-center items-center gap-2 bg-[#0075EB] hover:bg-[#005BBA] text-white px-6 py-3.5 rounded-xl text-[13px] font-black uppercase tracking-widest shadow-lg transition-all"
+                        className="inline-flex justify-center items-center gap-2 bg-[#635BFF] hover:bg-[#4B44DB] text-white px-6 py-3.5 rounded-xl text-[13px] font-black uppercase tracking-widest shadow-lg transition-all"
                     >
-                        Pay with Revolut <ArrowRight size={16} />
+                        Pay with Stripe <ArrowRight size={16} />
                     </a>
                     
                     <button 
